@@ -75,6 +75,14 @@ if [ $TRIGGER_REPO = "ufo" ]; then
   COMPILER_FLAGS+=( -DUFO_TEST_TIER=2 )
 fi
 
+if [ $TRIGGER_REPO = "anchor-jedi" ]; then
+  COMPILER_FLAGS+=( -DBUILD_ANCHOR=ON )
+fi
+
+if [ $TRIGGER_REPO = "msis-hwm-jedi" ]; then
+  COMPILER_FLAGS+=( -DBUILD_MSIS_HWM=ON )
+fi
+
 
 # Make sure the private key is a file.
 if [ -n "$GITHUB_APP_PRIVATE_KEY" ]; then
