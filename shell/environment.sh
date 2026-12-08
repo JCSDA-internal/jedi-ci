@@ -8,12 +8,6 @@ export CDASH_URL="https://cdash.jcsda.org"
 export SKIP_GITHUB_CHECK_RUNS='no'
 export CI_SCRIPTS_DIR=/workdir/bundle/jedi_ci_resources
 
-# ecbuild expects this to be set; various build templates are stored here.
-# CI_SPACKSTACK_22: images set this through the jedi-cmake module.
-if [ -d /opt/view ]; then
-    export jedi_cmake_ROOT=/opt/view
-fi
-
 # Additional exports for running OpenMPI MPI jobs as root
 # and with more resources than available
 export OMPI_ALLOW_RUN_AS_ROOT=1
@@ -96,13 +90,4 @@ if [ -n "$GITHUB_APP_PRIVATE_KEY" ]; then
     fi
 else
     echo "No value for \$GITHUB_APP_PRIVATE_KEY; skipping app auth config"
-fi
-
-# CI_SPACKSTACK_22: images have no /opt/view; remove with the old images.
-# https://github.com/JCSDA-internal/mpas-jedi/issues/919
-if [ -d /opt/view ]; then
-    rm -vf `find /opt/view/bin -iname '*esmf*'`
-    rm -vf `find /opt/view/lib -iname '*esmf*'`
-    rm -vf `find /opt/view/include -iname '*esmf*'`
-    rm -vf `find /opt/view/cmake -iname '*esmf*'`
 fi

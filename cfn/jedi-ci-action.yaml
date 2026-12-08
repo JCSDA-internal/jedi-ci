@@ -516,8 +516,7 @@ Resources:
         Command:
           - "bash"
           - "-c"
-          # CI_SPACKSTACK_22: images have no activate.sh; load modules to get aws.
-          - "if [ -f /opt/spack-environment/activate.sh ]; then source /opt/spack-environment/activate.sh; else load_jedi_bundle_env; fi && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
+          - "load_jedi_bundle_env && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
         Environment:
           - Name: CACHE_BUCKET
             Value: !Ref CachingBucketName
@@ -569,8 +568,7 @@ Resources:
         Command:
           - "bash"
           - "-c"
-          # CI_SPACKSTACK_22: images have no activate.sh; load modules to get aws.
-          - "if [ -f /opt/spack-environment/activate.sh ]; then source /opt/spack-environment/activate.sh; else load_jedi_bundle_env; fi && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
+          - "load_jedi_bundle_env && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
         Environment:
           - Name: CACHE_BUCKET
             Value: !Ref CachingBucketName
@@ -622,8 +620,7 @@ Resources:
         Command:
           - "bash"
           - "-c"
-          # CI_SPACKSTACK_22: images have no activate.sh; load modules to get aws.
-          - "if [ -f /opt/spack-environment/activate.sh ]; then source /opt/spack-environment/activate.sh; else load_jedi_bundle_env; fi && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
+          - "load_jedi_bundle_env && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
         Environment:
           - Name: CACHE_BUCKET
             Value: !Ref CachingBucketName
@@ -677,8 +674,7 @@ Resources:
         Command:
           - "bash"
           - "-c"
-          # CI_SPACKSTACK_22: images have no activate.sh; load modules to get aws.
-          - "if [ -f /opt/spack-environment/activate.sh ]; then source /opt/spack-environment/activate.sh; else load_jedi_bundle_env; fi && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
+          - "load_jedi_bundle_env && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
         Environment:
           - Name: CACHE_BUCKET
             Value: !Ref CachingBucketName
@@ -730,8 +726,7 @@ Resources:
         Command:
           - "bash"
           - "-c"
-          # CI_SPACKSTACK_22: images have no activate.sh; load modules to get aws.
-          - "if [ -f /opt/spack-environment/activate.sh ]; then source /opt/spack-environment/activate.sh; else load_jedi_bundle_env; fi && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
+          - "load_jedi_bundle_env && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
         Environment:
           - Name: CACHE_BUCKET
             Value: !Ref CachingBucketName
@@ -783,8 +778,7 @@ Resources:
         Command:
           - "bash"
           - "-c"
-          # CI_SPACKSTACK_22: images have no activate.sh; load modules to get aws.
-          - "if [ -f /opt/spack-environment/activate.sh ]; then source /opt/spack-environment/activate.sh; else load_jedi_bundle_env; fi && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
+          - "load_jedi_bundle_env && set -x && mkdir /workdir && aws s3 cp $CONFIGURED_BUNDLE_TARBALL_S3 /workdir/bundle.tar.gz && mkdir -p /workdir/bundle && tar -xzf /workdir/bundle.tar.gz --strip-components=1 -C /workdir/bundle && chmod +x /workdir/bundle/jedi_ci_resources/bootstrap_test.sh && /workdir/bundle/jedi_ci_resources/bootstrap_test.sh"
         Environment:
           - Name: CACHE_BUCKET
             Value: !Ref CachingBucketName
